@@ -1,0 +1,6 @@
+{
+  "name": "StudyAI",
+  "description": "An intelligent AI-powered study assistant for college and university students to solve doubts, generate quizzes, summarize PDFs, and track progress.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
